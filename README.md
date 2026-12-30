@@ -19,6 +19,7 @@ A terminal based music player for [Navidrome](https://www.navidrome.org/), writt
 Navidrome-CLI has been tested to work on Linux and Windows. Open your terminal of choice to start the install.
 
 1. You will need in install git in order to clone the repo:
+
 Linux (via Brew):
 ```bash
 brew install git
@@ -35,11 +36,13 @@ git --version
 ```
 
 2. Clone the repo:
+
 ```bash
 git clone https://github.com/avroralights/Navidrome-CLI.git
 cd Navidrome-CLI
 ```
 3. Install:
+
 Linux (make sure ./install.sh can execute then install):
 ```bash
 chmod +x install.sh
@@ -50,12 +53,15 @@ Windows (in Powershell):
 powershell -ExecutionPolicy Bypass -File .\install.ps1
 ```
 4. Use it!
+
 In windows you may have to close your terminal and re-open it, then type navicli and the application will start
 
 5. Updates
+
 Run 'git pull' in the Navidrome-CLI directory and follow the install process again.
 
 # Uninstall
+
 1. Navigate to the Navidrome-CLI directory
 
 2. Uninstall
@@ -80,7 +86,9 @@ You'll be asked whether to delete your saved data too. Go and mpv stay installed
 | `help` | Show this screen. |
 | `listAlbums` | List all albums. |
 | `listArtists` | List all artists. |
-| `listPlaylist` | List your playlists and shared ones. |
+| `listPlaylist` | List your playlists and shared ones. |## License
+
+Navidrome-CLI is free software, licensed under the [GNU General Public License v3.0](LICENSE). It comes with no warranty.
 | `listSongs` | List all songs. |
 | `mute` | Mute or unmute. |
 | `pause` | Pause the current song. |
