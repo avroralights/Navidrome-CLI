@@ -2,6 +2,11 @@
 
 A terminal music player for [Navidrome](https://www.navidrome.org/) servers, written in Go with [Bubble Tea](https://github.com/charmbracelet/bubbletea).
 
+## Project Disclosures 
+
+This is a personal project made with AI to help me learn about the Navidrome Subsonic API to one day build a full Navidrome client.
+This is in early ALPHA stages - RUN AT YOUR OWN RISK
+
 ## Features
 
 - Three saved server profiles, plus a quick connect that saves nothing
@@ -21,7 +26,7 @@ A terminal music player for [Navidrome](https://www.navidrome.org/) servers, wri
 ## Install
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/Navidrome-CLI.git
+git clone https://github.com/avroralights/Navidrome-CLI.git
 cd Navidrome-CLI
 ```
 
