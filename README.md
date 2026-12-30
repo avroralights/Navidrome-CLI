@@ -1,6 +1,7 @@
 # Navidrome-CLI
 
 A terminal based music player for [Navidrome](https://www.navidrome.org/), written in Go with [Bubble Tea](https://github.com/charmbracelet/bubbletea).
+Alpha Relase #2 should be expected the week of JAN 10th 2027
 
 ## Project Disclosures
 
@@ -87,8 +88,6 @@ You'll be asked whether to delete your saved data too. Go and mpv stay installed
 | `listAlbums` | List all albums. |
 | `listArtists` | List all artists. |
 | `listPlaylist` | List your playlists and shared ones. |## License
-
-Navidrome-CLI is free software, licensed under the [GNU General Public License v3.0](LICENSE). It comes with no warranty.
 | `listSongs` | List all songs. |
 | `mute` | Mute or unmute. |
 | `pause` | Pause the current song. |
