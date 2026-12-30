@@ -1,0 +1,14 @@
+# Built programs
+/navicli
+/Navidrome-CLI
+*.exe
+
+# Logs and temporary files
+*.log
+mpv-log.txt
+*.tmp
+
+# Saved logins and queue: these should never be committed
+profiles.json
+settings.json
+queue.json
