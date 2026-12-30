@@ -18,28 +18,28 @@ A terminal music player for [Navidrome](https://www.navidrome.org/) servers, wri
 - [Go](https://go.dev/dl/)
 - [mpv](https://mpv.io/)
 
-## Install and run
-
-Linux (with Homebrew):
-
-```bash
-brew install go mpv
-```
-
-Windows:
-
-```powershell
-winget install -e --id GoLang.Go
-winget install -e --id shinchiro.mpv
-```
-
-Then:
+## Install
 
 ```bash
 git clone https://github.com/YOUR-USERNAME/Navidrome-CLI.git
 cd Navidrome-CLI
-go run .
 ```
+
+Linux:
+
+```bash
+./install.sh
+```
+
+Windows (PowerShell):
+
+```powershell
+powershell -ExecutionPolicy Bypass -File .\install.ps1
+```
+
+Then open a terminal and type `navicli`. The scripts install Go and mpv if they're missing, using Homebrew on Linux or winget on Windows.
+
+To update, run `git pull` and then the install script again.
 
 ## Commands
 
@@ -96,3 +96,7 @@ Profiles, settings and the queue are stored in:
 - Windows: `%LOCALAPPDATA%\Navidrome-CLI`
 
 Passwords are not stored. The saved login tokens are enough to sign in to your server, so keep this folder private. Use `https://` when connecting from outside your home network.
+
+## License
+
+Navidrome-CLI is free software, licensed under the [GNU General Public License v3.0](LICENSE). It comes with no warranty.
