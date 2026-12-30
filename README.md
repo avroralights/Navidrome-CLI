@@ -41,6 +41,22 @@ Then open a terminal and type `navicli`. The scripts install Go and mpv if they'
 
 To update, run `git pull` and then the install script again.
 
+## Uninstall
+
+Linux:
+
+```bash
+./uninstall.sh
+```
+
+Windows (PowerShell):
+
+```powershell
+powershell -ExecutionPolicy Bypass -File .\uninstall.ps1
+```
+
+You'll be asked whether to delete your saved data too. Go and mpv stay installed.
+
 ## Commands
 
 | Command | What it does |
